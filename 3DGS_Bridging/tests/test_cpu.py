@@ -1,8 +1,8 @@
 """Tests sans GPU : à lancer aussi sur la machine AMD."""
 import os, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from passerelle.scene import scene_test, camera, projeter, LARGEUR, HAUTEUR
-from passerelle.ply import sauver_ply
+from Example.scene import scene_test, camera, projeter, LARGEUR, HAUTEUR
+from Example.ply import sauver_ply
 
 g = scene_test()
 uv = projeter(g["means"], *camera())
