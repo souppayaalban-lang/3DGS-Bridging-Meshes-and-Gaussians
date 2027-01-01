@@ -1,0 +1,4 @@
+numpy
+torch
+gsplat==1.5.3
+matplotlib
